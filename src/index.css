@@ -1,0 +1,53 @@
+/* Reset + Consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth & Premium Typography */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    'Roboto', sans-serif;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Dark theme background */
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 40%, #1e1b4b 100%);
+
+  min-height: 100vh;
+  color: #e2e8f0; /* light text for dark background */
+  letter-spacing: -0.2px;
+}
+
+/* Code font */
+code {
+  font-family: 'Fira Code', 'Consolas', monospace;
+}
+
+/* Main React wrapper */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional: smooth animations globally */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Default Container (use in all pages) */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  padding-inline: 24px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 16px;
+  }
+}
